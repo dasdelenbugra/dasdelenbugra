@@ -1,112 +1,91 @@
-[Uploading profile_README.md…]()
-<h1 align="center">Buğra Daşdelen</h1>
-<h3 align="center">Computer Engineering Graduate · AI/ML & Android Developer</h3>
+# Buğra Daşdelen
 
-<p align="center">
-  <a href="https://linkedin.com/in/ömer-buğra-daşdelen-24746124b">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:dasdelenbugra938@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=dasdelenbugra&style=flat&color=6366f1" alt="profile views"/>
-</p>
+Junior AI engineer. I build software in which a model does part of the work (a language model
+that investigates server logs, a detector that counts a store shelf, a phone camera that reads a
+price tag) and I measure whether it works before I say that it does.
 
----
+Aydın, Türkiye · open to remote work ·
+[LinkedIn](https://www.linkedin.com/in/dasdelenbugra/) ·
+[Email](mailto:dasdelenbugra938@gmail.com)
 
-### About me
+## Projects
 
-I'm a Computer Engineering graduate from Tokat Gaziosmanpaşa University with a focus on **AI/ML** and **Android development**. I enjoy building end-to-end solutions — from training models to deploying them inside mobile apps.
+### [Casefile](https://github.com/dasdelenbugra/casefile)
 
-My graduation project, **Market Rehberim**, combines Computer Vision with Android to let users photograph a product and compare prices across local markets. That project sits at the intersection of everything I love: real computer vision, mobile UX, and a tangible real-world problem.
+Ask a web server's logs questions in plain language and get an answer in which every number links
+to the query that produced it. A small local model investigates Apache logs through read-only query
+tools; afterwards, code traces each count, IP address and timestamp in its answer back to the tool
+result that holds it, and flags any number that no query returned. Six evaluation runs are in the
+repository, each with a hand-review note, including a change that fixed one question and broke
+another.
 
-- 📍 Aydın, Turkey — open to remote opportunities
-- 🎓 B.Sc. Computer Engineering — GPA 82.47/100 (final semester: 94.54/100)
-- 💬 Ask me about: Computer Vision, RAG pipelines, Android + AI integration
+`Python` `FastAPI` `Ollama` `SQLite` `Next.js` `TypeScript`
 
----
+### [Item Counter](https://github.com/dasdelenbugra/item-counter) · [live demo](https://item-counter-jade.vercel.app)
 
-### Tech stack
+Counts the products on a store shelf from a single photo and names them. A language model on its
+own counted the same photo as 124, 115 and 127, so counting runs on a YOLO11 detector in the
+browser, which gives the same count every time, and Gemini only reads the brands and product names.
 
-**AI / ML**
+`YOLO11` `ONNX Runtime Web` `Gemini` `Next.js` `Python`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
+### [Market Rehberim](https://github.com/dasdelenbugra/market-rehberim)
 
-**Android**
+Started as my graduation project; now an Android app with its own backend. It compares a product's
+price across seven national supermarket chains in all 81 provinces and local markets where they are
+listed, splits a shopping basket across stores to find the cheapest total, scans barcodes, and
+recognises products and shelf price tags with the camera. Search relevance is measured in CI, so
+that "muz" (banana) finds bananas, not banana wafers.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![MVVM](https://img.shields.io/badge/MVVM-0A0A0A?style=flat)
-![Hilt](https://img.shields.io/badge/Hilt_DI-4285F4?style=flat&logo=google&logoColor=white)
-![Room](https://img.shields.io/badge/Room_DB-4285F4?style=flat&logo=google&logoColor=white)
-![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=flat)
+`Kotlin` `MVVM` `Hilt` `Room` `ML Kit` `Flask`
 
-**Tools**
+### [ML Fundamentals](https://github.com/dasdelenbugra/ml-fundamentals)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
+Three classical projects kept as a record of the basics: a CNN for face-mask detection, KNN with
+neighbourhood components analysis for breast cancer classification, and six models compared on
+mushroom edibility.
 
----
+`TensorFlow` `Keras` `scikit-learn`
 
-### Featured projects
+### [Notzy](https://github.com/dasdelenbugra/Notzy)
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**Market Rehberim**](https://github.com/dasdelenbugra/MarketRehberim) | Graduation project — photograph a product, CV recognizes it, app compares prices across local markets (A101, Migros, Erenler) | Kotlin · OpenCV · Flask · MVVM · Hilt |
-| [**Log Analysis with RAG**](https://github.com/dasdelenbugra/Log-Analysis-With-Rag) | NLP Q&A system: 1000 Apache logs → FAISS vector index → BERT answers natural language queries | Python · FAISS · HuggingFace · Sentence Transformers |
-| [**Mask Detection CNN**](https://github.com/dasdelenbugra/MaskProject) | Real-time face mask detection — **90.9% test accuracy** on 440 images | TensorFlow · Keras · OpenCV |
-| [**Breast Cancer Classification**](https://github.com/dasdelenbugra/Breast-Cancer-Classification) | KNN + NCA achieves **99.4% accuracy** — 3 methods compared (Basic / PCA / NCA) | Scikit-learn · GridSearchCV · PCA · NCA |
-| [**Mushroom Classification**](https://github.com/dasdelenbugra/Mushroom-Classification) | 6 models compared on 8124 samples — Random Forest wins at **91%** | Scikit-learn · Pandas |
-| [**Notzy**](https://github.com/dasdelenbugra/Notzy) | Note-taking Android app with OCR — converts handwritten/printed images to digital text automatically | Kotlin · Tesseract OCR · MVVM · Room |
+An Android notes app that turns photographed handwriting or print into editable text with on-device
+text recognition.
 
----
+`Kotlin` `ML Kit` `Room` `MVVM`
 
-### Certifications
+## How I work
 
-<table>
-  <tr>
-    <td>🏛️</td>
-    <td><strong>BTK Akademi</strong> — Yapay Zeka & Üretken YZ Araçları ve Prompt Yazma Atölyesi</td>
-    <td><code>42 saat · Ekim 2024</code></td>
-  </tr>
-  <tr>
-    <td>🏛️</td>
-    <td><strong>T.C. Sanayi ve Teknoloji Bakanlığı</strong> — Yapay Zeka Uzmanlık Programı · Temel Eğitim</td>
-    <td><code>Ocak 2024</code></td>
-  </tr>
-  <tr>
-    <td>🏅</td>
-    <td><strong>AI Business School</strong> — Introduction to Machine Learning</td>
-    <td><code>Nisan 2024</code></td>
-  </tr>
-  <tr>
-    <td>🏅</td>
-    <td><strong>Pupillica</strong> — Android Geliştirme Bootcamp (68 ders)</td>
-    <td><code>2020</code></td>
-  </tr>
-</table>
+- **Measure, then claim.** Casefile publishes every evaluation run with a hand-review note,
+  including the mistakes review found in the evaluator itself. Item Counter counts with a detector
+  because the language model's counts of the same photo varied from run to run.
+- **Give each job to what does it reliably.** Counting goes to a detector, arithmetic to SQL,
+  citations to code; the language model reads, plans and explains.
+- **Make failures visible.** Casefile underlines numbers no query returned and stamps answers it
+  cannot back with evidence. Market Rehberim shows how old a price is instead of promising live
+  prices.
 
----
+## Experience
 
-### GitHub stats
+**Full-stack developer intern.** Added schema.org structured data, a sitemap and robots.txt across
+a company's production website, integrated a live-support widget and built a references section,
+in a Next.js and TypeScript codebase.
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=dasdelenbugra&show_icons=true&theme=default&hide_border=true&count_private=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasdelenbugra&layout=compact&theme=default&hide_border=true"/>
-</p>
+## Tools
 
----
+- **Models and ML:** Python, LLM tool calling, RAG, evaluation, Ollama, Gemini, YOLO,
+  ONNX Runtime, TensorFlow, Keras, scikit-learn, OpenCV, ML Kit
+- **Backend:** FastAPI, Flask, SQLite, Docker
+- **Web and mobile:** TypeScript, Next.js, React, Kotlin, Android (MVVM, Hilt, Room, Coroutines)
+- **Quality:** pytest, Vitest, ruff, mypy, GitHub Actions
 
-<p align="center">
-  <i>Open to junior AI/ML or Android roles — remote or İzmir · Aydın · İstanbul</i>
-</p>
+## Education and certificates
+
+- B.Sc. Computer Engineering, Tokat Gaziosmanpaşa University, 82.47/100 overall and 94.54/100 in
+  the final semester
+- Generative AI Tools and Prompt Engineering Workshop, BTK Akademi, 42 hours, 2024
+- AI Specialization Program, Fundamentals, Ministry of Industry and Technology of Türkiye, 2024
+- Introduction to Machine Learning, AI Business School, 2024
+- Android Development Bootcamp, 68 lessons, Pupillica, 2020
+
+Looking for junior AI engineer roles: remote, or in İzmir, Aydın or İstanbul.
